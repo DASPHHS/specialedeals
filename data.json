@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:46:12.999909+00:00",
+  "updatedAt": "2026-11-29T03:43:26.774997+00:00",
   "items": [
     {
       "id": "official-anwb-droomvakantie-2026",
@@ -20,8 +20,8 @@
       "kind": "contests",
       "source": "ANWB",
       "audience": "all",
-      "discoveredAt": "2026-11-28T22:46:12.999909+00:00",
-      "lastSeenAt": "2026-11-28T22:46:12.999909+00:00",
+      "discoveredAt": "2026-11-29T03:43:26.774997+00:00",
+      "lastSeenAt": "2026-11-29T03:43:26.774997+00:00",
       "status": "Voorwaarden handmatig gecontroleerd op 2026-10-27; controleer opnieuw bij deelname"
     },
     {
@@ -43,8 +43,8 @@
       "source": "ANWB",
       "audience": "all",
       "score": 95,
-      "discoveredAt": "2026-11-28T22:46:12.999909+00:00",
-      "lastSeenAt": "2026-11-28T22:46:12.999909+00:00",
+      "discoveredAt": "2026-11-29T03:43:26.774997+00:00",
+      "lastSeenAt": "2026-11-29T03:43:26.774997+00:00",
       "status": "Voorwaarden handmatig gecontroleerd op 2026-11-01; controleer opnieuw bij deelname"
     },
     {
@@ -183,7 +183,7 @@
     {
       "name": "Arc'teryx Sport Conrad",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "name": "Circle of Trust Sample Sale Winter 2026",
@@ -195,7 +195,7 @@
   "wishlistLastRead": "2026-11-01",
   "radarProfileLastRead": "2026-10-28",
   "minDealDiscountPercent": 10,
-  "dealCandidates": 1,
+  "dealCandidates": 2,
   "wishlistProducts": [
     {
       "id": "dyson-handstofzuiger",

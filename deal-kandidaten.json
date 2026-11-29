@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:46:12.999909+00:00",
+  "updatedAt": "2026-11-29T03:43:26.774997+00:00",
   "items": [
     {
       "id": "43ff8698ccd95b84169f",
@@ -7,7 +7,19 @@
       "url": "https://nl.pepper.com/aanbiedingen/stanley-giga-sale-50-korting-op-maar-liefst-462-artikelen-430044",
       "source": "Pepper",
       "wishlistMatches": [],
-      "detectedAt": "2026-11-28T22:46:12.999909+00:00",
+      "detectedAt": "2026-11-29T03:43:26.774997+00:00",
+      "status": "Niet geverifieerd: actuele prijs en vergelijking ontbreken",
+      "qualityGate": "Onderzoekslead; prijs, voorraad en besparing nog niet geverifieerd"
+    },
+    {
+      "id": "487aa5ad45108c1fa5c4",
+      "title": "redeem CODE ADVENT20 – NUR REGULÄRE WARE, OHNE ARC'TERYX",
+      "url": "https://www.sport-conrad.com/sale/outdoorbekleidung/",
+      "source": "Arc'teryx Sport Conrad",
+      "wishlistMatches": [
+        "arcteryx-outdoor"
+      ],
+      "detectedAt": "2026-11-29T03:43:26.774997+00:00",
       "status": "Niet geverifieerd: actuele prijs en vergelijking ontbreken",
       "qualityGate": "Onderzoekslead; prijs, voorraad en besparing nog niet geverifieerd"
     }

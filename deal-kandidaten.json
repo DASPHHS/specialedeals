@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:19:02.032659+00:00",
+  "updatedAt": "2026-11-29T21:44:00.347823+00:00",
   "items": [
     {
       "id": "b9683bd3ad270b45bcf7",
@@ -7,7 +7,17 @@
       "url": "https://nl.pepper.com/aanbiedingen/black-friday-ribeye-wagyu-a5-japans-50-korting-430176",
       "source": "Pepper",
       "wishlistMatches": [],
-      "detectedAt": "2026-11-29T13:19:02.032659+00:00",
+      "detectedAt": "2026-11-29T21:44:00.347823+00:00",
+      "status": "Niet geverifieerd: actuele prijs en vergelijking ontbreken",
+      "qualityGate": "Onderzoekslead; prijs, voorraad en besparing nog niet geverifieerd"
+    },
+    {
+      "id": "eb48ba3a9337ebb7862c",
+      "title": "30% korting op elektrische dekens @ HEMA",
+      "url": "https://nl.pepper.com/aanbiedingen/30-korting-op-elektrische-dekens-at-hema-430215",
+      "source": "Pepper",
+      "wishlistMatches": [],
+      "detectedAt": "2026-11-29T21:44:00.347823+00:00",
       "status": "Niet geverifieerd: actuele prijs en vergelijking ontbreken",
       "qualityGate": "Onderzoekslead; prijs, voorraad en besparing nog niet geverifieerd"
     },
@@ -19,7 +29,7 @@
       "wishlistMatches": [
         "arcteryx-outdoor"
       ],
-      "detectedAt": "2026-11-29T13:19:02.032659+00:00",
+      "detectedAt": "2026-11-29T21:44:00.347823+00:00",
       "status": "Niet geverifieerd: actuele prijs en vergelijking ontbreken",
       "qualityGate": "Onderzoekslead; prijs, voorraad en besparing nog niet geverifieerd"
     }

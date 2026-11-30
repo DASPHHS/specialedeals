@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T15:29:06.913852+01:00",
+  "updatedAt": "2026-11-30T18:19:15.741653+01:00",
   "scope": "Selective Bing RSS research, not an ecommerce API or live price verification",
   "searchedThisRun": 12,
   "errors": [],
@@ -13,7 +13,7 @@
     },
     {
       "wishId": "janzen-earth",
-      "searchedAt": "2026-11-29T15:29:06.913852+01:00",
+      "searchedAt": "2026-11-30T18:19:15.741653+01:00",
       "query": "JANZEN Earth",
       "leads": [],
       "status": "ok",
@@ -21,7 +21,7 @@
     },
     {
       "wishId": "hoka-schoenen",
-      "searchedAt": "2026-11-29T15:29:06.913852+01:00",
+      "searchedAt": "2026-11-30T18:19:15.741653+01:00",
       "query": "HOKA Arahi",
       "leads": [],
       "status": "ok",
@@ -29,7 +29,7 @@
     },
     {
       "wishId": "arcteryx-outdoor",
-      "searchedAt": "2026-11-29T15:29:06.913852+01:00",
+      "searchedAt": "2026-11-30T18:19:15.741653+01:00",
       "query": "Arc'teryx",
       "leads": [],
       "status": "ok",
@@ -37,7 +37,7 @@
     },
     {
       "wishId": "apple-airpods",
-      "searchedAt": "2026-11-29T15:29:06.913852+01:00",
+      "searchedAt": "2026-11-30T18:19:15.741653+01:00",
       "query": "Apple AirPods (standaardmodel)",
       "leads": [],
       "status": "ok",
@@ -45,18 +45,18 @@
     },
     {
       "wishId": "apple-airpods-pro",
-      "searchedAt": "2026-11-24T17:11:48.182854+01:00",
+      "searchedAt": "2026-11-30T18:19:15.741653+01:00",
       "query": "AirPods Pro",
       "leads": [],
-      "status": "stale",
+      "status": "ok",
       "searchSource": "Bing RSS webzoekresultaten"
     },
     {
       "wishId": "apple-macbook",
-      "searchedAt": "2026-11-24T17:11:48.182854+01:00",
+      "searchedAt": "2026-11-30T18:19:15.741653+01:00",
       "query": "Apple MacBook",
       "leads": [],
-      "status": "stale",
+      "status": "ok",
       "searchSource": "Bing RSS webzoekresultaten"
     },
     {
@@ -96,7 +96,7 @@
       "searchedAt": "2026-11-27T16:28:49.346783+01:00",
       "query": "Yves Saint Laurent M7",
       "leads": [],
-      "status": "ok",
+      "status": "stale",
       "searchSource": "Bing RSS webzoekresultaten"
     },
     {
@@ -104,7 +104,7 @@
       "searchedAt": "2026-11-27T16:28:49.346783+01:00",
       "query": "Yves Saint Laurent Y",
       "leads": [],
-      "status": "ok",
+      "status": "stale",
       "searchSource": "Bing RSS webzoekresultaten"
     },
     {
@@ -112,7 +112,7 @@
       "searchedAt": "2026-11-28T15:27:13.712850+01:00",
       "query": "Apple iMac",
       "leads": [],
-      "status": "ok",
+      "status": "stale",
       "searchSource": "Bing RSS webzoekresultaten"
     },
     {
@@ -120,7 +120,7 @@
       "searchedAt": "2026-11-28T15:27:13.712850+01:00",
       "query": "Lampe Berger",
       "leads": [],
-      "status": "ok",
+      "status": "stale",
       "searchSource": "Bing RSS webzoekresultaten"
     },
     {
@@ -141,7 +141,7 @@
     },
     {
       "wishId": "premium-padel-balls",
-      "searchedAt": "2026-11-29T15:29:06.913852+01:00",
+      "searchedAt": "2026-11-30T18:19:15.741653+01:00",
       "query": "HEAD Padel Pro S+",
       "leads": [],
       "status": "ok",
@@ -149,7 +149,7 @@
     },
     {
       "wishId": "dyson-airwrap",
-      "searchedAt": "2026-11-29T15:29:06.913852+01:00",
+      "searchedAt": "2026-11-30T18:19:15.741653+01:00",
       "query": "Dyson Airwrap",
       "leads": [],
       "status": "ok",
@@ -157,7 +157,7 @@
     },
     {
       "wishId": "arcteryx-gamma-broek",
-      "searchedAt": "2026-11-29T15:29:06.913852+01:00",
+      "searchedAt": "2026-11-30T18:19:15.741653+01:00",
       "query": "Arc'teryx Gamma Pant",
       "leads": [],
       "status": "ok",
@@ -165,7 +165,7 @@
     },
     {
       "wishId": "arcteryx-werkbroek-alternatief",
-      "searchedAt": "2026-11-29T15:29:06.913852+01:00",
+      "searchedAt": "2026-11-30T18:19:15.741653+01:00",
       "query": "Arc'teryx pants",
       "leads": [],
       "status": "ok",
@@ -173,7 +173,7 @@
     },
     {
       "wishId": "arcteryx-wit-logo-shirt",
-      "searchedAt": "2026-11-29T15:29:06.913852+01:00",
+      "searchedAt": "2026-11-30T18:19:15.741653+01:00",
       "query": "Arc'teryx T-shirt",
       "leads": [],
       "status": "ok",
@@ -181,7 +181,7 @@
     },
     {
       "wishId": "luxe-huisparfum-alternatief",
-      "searchedAt": "2026-11-29T15:29:06.913852+01:00",
+      "searchedAt": "2026-11-30T18:19:15.741653+01:00",
       "query": "home fragrance diffuser",
       "leads": [],
       "status": "ok",

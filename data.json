@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T21:44:00.347823+00:00",
+  "updatedAt": "2026-11-30T03:24:35.714163+00:00",
   "items": [
     {
       "id": "official-anwb-droomvakantie-2026",
@@ -20,8 +20,8 @@
       "kind": "contests",
       "source": "ANWB",
       "audience": "all",
-      "discoveredAt": "2026-11-29T21:44:00.347823+00:00",
-      "lastSeenAt": "2026-11-29T21:44:00.347823+00:00",
+      "discoveredAt": "2026-11-30T03:24:35.714163+00:00",
+      "lastSeenAt": "2026-11-30T03:24:35.714163+00:00",
       "status": "Voorwaarden handmatig gecontroleerd op 2026-10-27; controleer opnieuw bij deelname"
     },
     {
@@ -43,25 +43,9 @@
       "source": "ANWB",
       "audience": "all",
       "score": 95,
-      "discoveredAt": "2026-11-29T21:44:00.347823+00:00",
-      "lastSeenAt": "2026-11-29T21:44:00.347823+00:00",
+      "discoveredAt": "2026-11-30T03:24:35.714163+00:00",
+      "lastSeenAt": "2026-11-30T03:24:35.714163+00:00",
       "status": "Voorwaarden handmatig gecontroleerd op 2026-11-01; controleer opnieuw bij deelname"
-    },
-    {
-      "id": "2beb1ee659e48ec68598",
-      "kind": "sales",
-      "title": "Circle of Trust Sample Sale Winter 2026",
-      "description": "Evenementvermelding. Controleer plaats, datum, maten, tickets en prijzen bij de organisator.",
-      "source": "We Love Sample Sales",
-      "url": "https://www.welovesamplesales.nl/samplesaleagenda/8308/circle-of-trust-sample-sale-winter-2026-nov-2026",
-      "category": "Sample sales",
-      "wishlistMatches": [],
-      "priceVerified": false,
-      "status": "Te controleren",
-      "score": 70,
-      "audience": "all",
-      "discoveredAt": "2026-11-26T02:49:40.179750+00:00",
-      "lastSeenAt": "2026-11-27T15:00:11.400805+00:00"
     }
   ],
   "sources": [
@@ -183,7 +167,7 @@
     {
       "name": "Arc'teryx Sport Conrad",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "Circle of Trust Sample Sale Winter 2026",
@@ -195,7 +179,7 @@
   "wishlistLastRead": "2026-11-01",
   "radarProfileLastRead": "2026-10-28",
   "minDealDiscountPercent": 10,
-  "dealCandidates": 3,
+  "dealCandidates": 2,
   "wishlistProducts": [
     {
       "id": "dyson-handstofzuiger",

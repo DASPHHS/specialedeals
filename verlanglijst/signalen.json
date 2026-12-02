@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T01:12:04.984144+01:00",
+  "updatedAt": "2026-12-02T09:42:17.386518+01:00",
   "sourceSnapshots": [
     "2026-12-01T08:55:16+01:00",
-    "2026-11-30T20:00:09+01:00"
+    "2026-12-02T03:08:42+01:00"
   ],
   "wishCount": 23,
   "candidateCount": 0,
@@ -13,7 +13,7 @@
   "researchErrorCount": 0,
   "pricewatchCount": 0,
   "pricewatchErrorCount": 0,
-  "shopsSeen": 22,
+  "shopsSeen": 25,
   "shops": {
     "Albert Heijn": 2714,
     "Jumbo": 1761,
@@ -30,12 +30,15 @@
     "Boon's Markt": 79,
     "MCD": 78,
     "Coop": 77,
+    "Intratuin": 58,
     "coop": 56,
     "Etos": 40,
     "Trekpleister": 40,
     "SPAR": 39,
     "dagwinkel": 37,
-    "Wibra": 12,
+    "DA": 24,
+    "Wibra": 13,
+    "Action": 8,
     "PLUS": 1
   },
   "items": [

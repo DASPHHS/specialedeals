@@ -1,29 +1,6 @@
 {
-  "updatedAt": "2026-12-06T21:49:45.659192+00:00",
+  "updatedAt": "2026-12-07T03:25:22.752056+00:00",
   "items": [
-    {
-      "id": "official-anwb-droomvakantie-2026",
-      "title": "ANWB: win €5.000 voor je droomvakantie",
-      "description": "Gratis deelname, voor inwoners van Nederland vanaf 18 jaar. Eén deelname per persoon. Win €5.000 te besteden aan een ANWB-vakantie. Actie ter promotie van de ANWB Vakantie-nieuwsbrief. Officiële actievoorwaarden gecontroleerd op 27 oktober 2026.",
-      "url": "https://www.anwb.nl/vakantie/reizen-van-anwb/winacties/win-je-droomvakantie-social",
-      "organizer": "ANWB",
-      "category": "Vakanties & reizen",
-      "prizeValueEUR": 5000,
-      "price": "Prijswaarde €5.000",
-      "startDate": "2026-10-22",
-      "endDate": "2026-12-06",
-      "date": "Tot en met 6 december 2026",
-      "officialTermsUrl": "https://www.anwb.nl/vakantie/reizen-van-anwb/voorwaarden",
-      "verifiedAt": "2026-10-27",
-      "conditions": "Gratis; woonachtig Nederland, 18+, één deelname per persoon. Nieuwsbriefpromotie.",
-      "score": 95,
-      "kind": "contests",
-      "source": "ANWB",
-      "audience": "all",
-      "discoveredAt": "2026-12-06T21:49:45.659192+00:00",
-      "lastSeenAt": "2026-12-06T21:49:45.659192+00:00",
-      "status": "Voorwaarden handmatig gecontroleerd op 2026-10-27; controleer opnieuw bij deelname"
-    },
     {
       "id": "official-anwb-parijs-kampioen4-2026",
       "title": "ANWB: win een 3-daagse stedentrip Parijs voor twee",
@@ -43,8 +20,8 @@
       "source": "ANWB",
       "audience": "all",
       "score": 95,
-      "discoveredAt": "2026-12-06T21:49:45.659192+00:00",
-      "lastSeenAt": "2026-12-06T21:49:45.659192+00:00",
+      "discoveredAt": "2026-12-07T03:25:22.752056+00:00",
+      "lastSeenAt": "2026-12-07T03:25:22.752056+00:00",
       "status": "Voorwaarden handmatig gecontroleerd op 2026-11-01; controleer opnieuw bij deelname"
     }
   ],

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T05:11:39.490362+01:00",
+  "updatedAt": "2026-12-08T17:29:56.409550+01:00",
   "sourceSnapshots": [
-    "2026-12-07T18:33:34+01:00",
+    "2026-12-08T06:48:00+01:00",
     "2026-12-07T20:06:01+01:00"
   ],
   "wishCount": 23,
@@ -15,13 +15,13 @@
   "pricewatchErrorCount": 0,
   "shopsSeen": 23,
   "shops": {
-    "Albert Heijn": 2870,
-    "Jumbo": 1860,
+    "Albert Heijn": 2875,
+    "Jumbo": 2028,
     "PLUS": 1671,
     "Poiesz": 881,
     "Hoogvliet": 764,
     "DekaMarkt": 564,
-    "Dirk": 508,
+    "Dirk": 510,
     "Ekoplaza": 501,
     "Amazing Oriental": 183,
     "Aldi": 164,

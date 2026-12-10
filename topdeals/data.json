@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T07:42:56.336971+01:00",
+  "generatedAt": "2026-12-11T00:56:20.126521+01:00",
   "timeZone": "Europe/Amsterdam",
   "sortPolicy": "Wishlist affinity, individual item price, source quality, advertised reference discount and source diversity. This is a ranked shortlist, NOT verified savings.",
   "coverage": "Only PrijsProfeet and selected FeedMyCart/DA/Intratuin sources; not all supermarkets, building-supply stores or webshops.",
@@ -17,7 +17,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "apple-airpods-pro"
       ],
@@ -33,7 +33,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "apple-airpods"
       ],
@@ -49,7 +49,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "lampe-berger-geuren"
       ],
@@ -65,7 +65,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "luxe-huisparfum-alternatief"
       ],
@@ -81,7 +81,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "hightech-gadgets"
       ],
@@ -97,7 +97,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "apple-macbook"
       ],
@@ -113,7 +113,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "apple-macbook"
       ],
@@ -129,7 +129,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "apple-imac"
       ],
@@ -145,7 +145,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "usb-hubs-premium"
       ],
@@ -161,7 +161,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "hoka-schoenen"
       ],
@@ -177,7 +177,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "hoka-schoenen"
       ],
@@ -193,7 +193,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "hoka-schoenen"
       ],
@@ -209,7 +209,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "arcteryx-gamma-broek"
       ],
@@ -225,7 +225,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "arcteryx-werkbroek-alternatief"
       ],
@@ -241,7 +241,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "arcteryx-wit-logo-shirt"
       ],
@@ -299,7 +299,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "dyson-handstofzuiger"
       ],
@@ -315,7 +315,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "dyson-airwrap"
       ],
@@ -331,7 +331,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "apple-watch-ultra"
       ],
@@ -347,7 +347,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-10T07:42:56.336971+01:00",
+      "checkedAgainstFeedAt": "2026-12-11T00:56:20.126521+01:00",
       "trackedWishIds": [
         "janzen-earth"
       ],
@@ -376,25 +376,25 @@
   "sourceHealth": [
     {
       "source": "PrijsProfeet",
-      "sourceUpdatedAt": "2026-12-09T20:27:55+01:00",
-      "ageHours": 11.3,
+      "sourceUpdatedAt": "2026-12-10T22:22:08+01:00",
+      "ageHours": 2.6,
       "usable": true,
-      "offersInSnapshot": 12460
+      "offersInSnapshot": 12651
     },
     {
       "source": "FeedMyCart",
-      "sourceUpdatedAt": "2026-12-09T21:44:38+01:00",
-      "ageHours": 10.0,
+      "sourceUpdatedAt": "2026-12-10T23:29:42+01:00",
+      "ageHours": 1.4,
       "usable": true,
-      "offersInSnapshot": 184
+      "offersInSnapshot": 183
     }
   ],
   "discarded": {
-    "expired_or_bad_price": 611,
+    "expired_or_bad_price": 687,
     "stale_source": 0,
-    "duplicates": 30
+    "duplicates": 49
   },
-  "eligibleCount": 12003,
+  "eligibleCount": 12098,
   "wishlistMatchedCount": 0,
   "categories": {
     "persoonlijk": {
@@ -404,7 +404,7 @@
     },
     "supermarkt": {
       "label": "Supermarkt & boodschappen",
-      "available": 9992,
+      "available": 10087,
       "top10": [
         {
           "id": "prijsprofeet:hoogvliet:hoogvliet_733644000_2026-12-08",
@@ -435,8 +435,8 @@
           "rankScore": 35
         },
         {
-          "id": "prijsprofeet:vomar:vomar_folder_tefal-daily-cook-ceramic-pannenkoekpan_2026-12-06",
-          "title": "Tefal Daily Cook Ceramic Pannenkoekpan",
+          "id": "prijsprofeet:vomar:vomar_folder_daily-cook-ceramic-pannenkoekpan_2026-12-10",
+          "title": "Daily Cook Ceramic Pannenkoekpan",
           "shop": "Vomar",
           "category": "supermarkt",
           "source": "PrijsProfeet",
@@ -447,7 +447,7 @@
           "advertisedReferenceEUR": 59.99,
           "advertisedDiscountPercent": 78.3,
           "offerType": "percentage",
-          "startDate": "2026-12-06",
+          "startDate": "2026-12-10",
           "endDate": "2026-12-12",
           "dateEstimated": false,
           "individualDateUnknown": false,
@@ -463,8 +463,8 @@
           "rankScore": 35
         },
         {
-          "id": "prijsprofeet:vomar:vomar_folder_tefal-daily-cook-ceramic-koekenpan-20-cm_2026-12-06",
-          "title": "Tefal Daily Cook Ceramic Koekenpan Ø 20 cm",
+          "id": "prijsprofeet:vomar:vomar_folder_daily-cook-ceramic-koekenpan-20-cm_2026-12-10",
+          "title": "Daily Cook Ceramic Koekenpan Ø 20 cm",
           "shop": "Vomar",
           "category": "supermarkt",
           "source": "PrijsProfeet",
@@ -475,7 +475,7 @@
           "advertisedReferenceEUR": 44.99,
           "advertisedDiscountPercent": 77.8,
           "offerType": "percentage",
-          "startDate": "2026-12-06",
+          "startDate": "2026-12-10",
           "endDate": "2026-12-12",
           "dateEstimated": false,
           "individualDateUnknown": false,
@@ -491,8 +491,8 @@
           "rankScore": 35
         },
         {
-          "id": "prijsprofeet:vomar:vomar_folder_tefal-daily-cook-ceramic-koekenpan-28-cm_2026-12-06",
-          "title": "Tefal Daily Cook Ceramic Koekenpan Ø 28 cm",
+          "id": "prijsprofeet:vomar:vomar_folder_daily-cook-ceramic-koekenpan-28-cm_2026-12-10",
+          "title": "Daily Cook Ceramic Koekenpan Ø 28 cm",
           "shop": "Vomar",
           "category": "supermarkt",
           "source": "PrijsProfeet",
@@ -503,7 +503,7 @@
           "advertisedReferenceEUR": 64.99,
           "advertisedDiscountPercent": 76.9,
           "offerType": "percentage",
-          "startDate": "2026-12-06",
+          "startDate": "2026-12-10",
           "endDate": "2026-12-12",
           "dateEstimated": false,
           "individualDateUnknown": false,
@@ -519,8 +519,8 @@
           "rankScore": 35
         },
         {
-          "id": "prijsprofeet:vomar:vomar_folder_tefal-daily-cook-ceramic-koekenpan-24-cm_2026-12-06",
-          "title": "Tefal Daily Cook Ceramic Koekenpan Ø 24 cm",
+          "id": "prijsprofeet:vomar:vomar_folder_daily-cook-ceramic-koekenpan-24-cm_2026-12-10",
+          "title": "Daily Cook Ceramic Koekenpan Ø 24 cm",
           "shop": "Vomar",
           "category": "supermarkt",
           "source": "PrijsProfeet",
@@ -531,7 +531,7 @@
           "advertisedReferenceEUR": 54.99,
           "advertisedDiscountPercent": 76.4,
           "offerType": "percentage",
-          "startDate": "2026-12-06",
+          "startDate": "2026-12-10",
           "endDate": "2026-12-12",
           "dateEstimated": false,
           "individualDateUnknown": false,
@@ -563,7 +563,7 @@
           "endDate": "2026-12-13",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-09",
+          "observedAt": "2026-12-10",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -631,19 +631,19 @@
           "rankScore": 32.05
         },
         {
-          "id": "prijsprofeet:albert_heijn:ah_wi466520_2026-12-07",
-          "title": "Hertog Ijssalon advocaat royaal",
-          "shop": "Albert Heijn",
+          "id": "prijsprofeet:dekamarkt:dekamarkt_100726_2026-12-11",
+          "title": "Ola Viennetta salted caramel",
+          "shop": "DekaMarkt",
           "category": "supermarkt",
           "source": "PrijsProfeet",
-          "url": "https://www.ah.nl/producten/product/wi466520/hertog-ijssalon-advocaat-royaal",
-          "priceEUR": 1.49,
-          "unitPriceEUR": 1.8,
+          "url": "https://www.dekamarkt.nl/boodschappen/diepvries/ijs/ola-viennetta-salted-caramel/100726",
+          "priceEUR": 0.89,
+          "unitPriceEUR": 1.37,
           "unit": "L",
-          "advertisedReferenceEUR": 5.99,
-          "advertisedDiscountPercent": 75.1,
+          "advertisedReferenceEUR": 4.59,
+          "advertisedDiscountPercent": 80.6,
           "offerType": "percentage",
-          "startDate": "2026-12-07",
+          "startDate": "2026-12-11",
           "endDate": "2026-12-13",
           "dateEstimated": false,
           "individualDateUnknown": false,
@@ -659,19 +659,19 @@
           "rankScore": 32
         },
         {
-          "id": "prijsprofeet:albert_heijn:ah_wi221373_2026-12-07",
-          "title": "Hertog Ijssalon drie chocolades",
-          "shop": "Albert Heijn",
+          "id": "prijsprofeet:dekamarkt:dekamarkt_92103_2026-12-11",
+          "title": "Ola Viennetta vanille",
+          "shop": "DekaMarkt",
           "category": "supermarkt",
           "source": "PrijsProfeet",
-          "url": "https://www.ah.nl/producten/product/wi221373/hertog-ijssalon-drie-chocolades",
-          "priceEUR": 1.49,
-          "unitPriceEUR": 1.8,
+          "url": "https://www.dekamarkt.nl/boodschappen/diepvries/ijs/ola-viennetta-vanille/92103",
+          "priceEUR": 0.89,
+          "unitPriceEUR": 1.37,
           "unit": "L",
-          "advertisedReferenceEUR": 5.99,
-          "advertisedDiscountPercent": 75.1,
+          "advertisedReferenceEUR": 3.65,
+          "advertisedDiscountPercent": 75.6,
           "offerType": "percentage",
-          "startDate": "2026-12-07",
+          "startDate": "2026-12-11",
           "endDate": "2026-12-13",
           "dateEstimated": false,
           "individualDateUnknown": false,
@@ -719,7 +719,7 @@
           "endDate": "2026-12-13",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-09",
+          "observedAt": "2026-12-10",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -747,7 +747,7 @@
           "endDate": "2026-12-13",
           "dateEstimated": false,
           "individualDateUnknown": false,
-          "observedAt": "2026-12-09",
+          "observedAt": "2026-12-10",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -775,7 +775,7 @@
           "endDate": "2026-12-13",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-09",
+          "observedAt": "2026-12-10",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -803,7 +803,7 @@
           "endDate": "2026-12-13",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-09",
+          "observedAt": "2026-12-10",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -831,7 +831,7 @@
           "endDate": "2026-12-13",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-09",
+          "observedAt": "2026-12-10",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -859,7 +859,35 @@
           "endDate": "2026-12-13",
           "dateEstimated": false,
           "individualDateUnknown": false,
-          "observedAt": "2026-12-09",
+          "observedAt": "2026-12-10",
+          "wishMatches": [],
+          "evidence": "Retailer promotion reference, not an independently verified discount",
+          "verifiedDeal": false,
+          "verifiedAllInPrice": false,
+          "shippingEUR": null,
+          "quality": "Bronoverzicht of externe productfeed; exacte productpagina/voorraad niet bevestigd",
+          "directProductPage": false,
+          "bundle": false,
+          "rankScore": 34.49
+        },
+        {
+          "id": "feedmycart:etos:3a5e1a42c8263796",
+          "title": "DKNY Be Extra Delicious Eau De Parfum 30 ML",
+          "shop": "Etos",
+          "category": "drogisterij",
+          "source": "FeedMyCart",
+          "url": "https://feedmycart.nl/en/countries/netherlands/etos/",
+          "priceEUR": 18.74,
+          "unitPriceEUR": null,
+          "unit": null,
+          "advertisedReferenceEUR": 48.5,
+          "advertisedDiscountPercent": 61.4,
+          "offerType": "25% korting",
+          "startDate": null,
+          "endDate": "2026-12-13",
+          "dateEstimated": false,
+          "individualDateUnknown": false,
+          "observedAt": "2026-12-10",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -887,7 +915,7 @@
           "endDate": "2026-12-13",
           "dateEstimated": false,
           "individualDateUnknown": false,
-          "observedAt": "2026-12-09",
+          "observedAt": "2026-12-10",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -897,34 +925,6 @@
           "directProductPage": false,
           "bundle": false,
           "rankScore": 34.42
-        },
-        {
-          "id": "feedmycart:etos:a3902e32e5403c68",
-          "title": "Calvin Klein Eternity Eau De Parfum For Women 100 ML",
-          "shop": "Etos",
-          "category": "drogisterij",
-          "source": "FeedMyCart",
-          "url": "https://feedmycart.nl/en/countries/netherlands/etos/",
-          "priceEUR": 42.99,
-          "unitPriceEUR": null,
-          "unit": null,
-          "advertisedReferenceEUR": 110.0,
-          "advertisedDiscountPercent": 60.9,
-          "offerType": null,
-          "startDate": null,
-          "endDate": "2026-12-13",
-          "dateEstimated": false,
-          "individualDateUnknown": false,
-          "observedAt": "2026-12-09",
-          "wishMatches": [],
-          "evidence": "Retailer promotion reference, not an independently verified discount",
-          "verifiedDeal": false,
-          "verifiedAllInPrice": false,
-          "shippingEUR": null,
-          "quality": "Bronoverzicht of externe productfeed; exacte productpagina/voorraad niet bevestigd",
-          "directProductPage": false,
-          "bundle": false,
-          "rankScore": 34.31
         },
         {
           "id": "prijsprofeet:vomar:vomar_folder_andrelon-shampoo_2026-12-06",
@@ -962,7 +962,7 @@
           "source": "PrijsProfeet",
           "url": "https://www.aldi.nl/product/deodorant-91216616.html",
           "priceEUR": 1.99,
-          "unitPriceEUR": 1.99,
+          "unitPriceEUR": 13.27,
           "unit": "L",
           "advertisedReferenceEUR": 4.39,
           "advertisedDiscountPercent": 54.7,
@@ -1071,7 +1071,7 @@
           "endDate": "2026-12-13",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-09",
+          "observedAt": "2026-12-10",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -1099,7 +1099,7 @@
           "endDate": "2026-12-13",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-09",
+          "observedAt": "2026-12-10",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -1301,7 +1301,7 @@
           "endDate": "2026-12-13",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-09",
+          "observedAt": "2026-12-10",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -1329,7 +1329,7 @@
           "endDate": "2026-12-13",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-09",
+          "observedAt": "2026-12-10",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -1357,7 +1357,7 @@
           "endDate": "2026-12-13",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-09",
+          "observedAt": "2026-12-10",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -1385,7 +1385,7 @@
           "endDate": "2026-12-13",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-09",
+          "observedAt": "2026-12-10",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -1413,7 +1413,7 @@
           "endDate": "2026-12-15",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-09",
+          "observedAt": "2026-12-10",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,

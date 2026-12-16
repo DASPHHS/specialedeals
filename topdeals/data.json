@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T08:56:59.460766+01:00",
+  "generatedAt": "2026-12-16T19:48:38.242095+01:00",
   "timeZone": "Europe/Amsterdam",
   "sortPolicy": "Wishlist affinity, individual item price, source quality, advertised reference discount and source diversity. This is a ranked shortlist, NOT verified savings.",
   "coverage": "Only PrijsProfeet and selected FeedMyCart/DA/Intratuin sources; not all supermarkets, building-supply stores or webshops.",
@@ -17,7 +17,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "apple-airpods-pro"
       ],
@@ -33,7 +33,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "apple-airpods"
       ],
@@ -49,7 +49,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "lampe-berger-geuren"
       ],
@@ -65,7 +65,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "luxe-huisparfum-alternatief"
       ],
@@ -81,7 +81,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "hightech-gadgets"
       ],
@@ -97,7 +97,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "apple-macbook"
       ],
@@ -113,7 +113,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "apple-macbook"
       ],
@@ -129,7 +129,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "apple-imac"
       ],
@@ -145,7 +145,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "usb-hubs-premium"
       ],
@@ -161,7 +161,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "hoka-schoenen"
       ],
@@ -177,7 +177,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "hoka-schoenen"
       ],
@@ -193,7 +193,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "hoka-schoenen"
       ],
@@ -209,7 +209,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "arcteryx-gamma-broek"
       ],
@@ -225,7 +225,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "arcteryx-werkbroek-alternatief"
       ],
@@ -241,7 +241,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "arcteryx-wit-logo-shirt"
       ],
@@ -299,7 +299,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "dyson-handstofzuiger"
       ],
@@ -315,7 +315,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "dyson-airwrap"
       ],
@@ -331,7 +331,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "apple-watch-ultra"
       ],
@@ -347,7 +347,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-16T08:56:59.460766+01:00",
+      "checkedAgainstFeedAt": "2026-12-16T19:48:38.242095+01:00",
       "trackedWishIds": [
         "janzen-earth"
       ],
@@ -376,25 +376,25 @@
   "sourceHealth": [
     {
       "source": "PrijsProfeet",
-      "sourceUpdatedAt": "2026-12-16T02:34:05+01:00",
-      "ageHours": 6.4,
+      "sourceUpdatedAt": "2026-12-16T17:19:02+01:00",
+      "ageHours": 2.5,
       "usable": true,
-      "offersInSnapshot": 10030
+      "offersInSnapshot": 11853
     },
     {
       "source": "FeedMyCart",
-      "sourceUpdatedAt": "2026-12-16T03:13:58+01:00",
-      "ageHours": 5.7,
+      "sourceUpdatedAt": "2026-12-16T18:05:21+01:00",
+      "ageHours": 1.7,
       "usable": true,
       "offersInSnapshot": 144
     }
   ],
   "discarded": {
-    "expired_or_bad_price": 787,
+    "expired_or_bad_price": 871,
     "stale_source": 0,
     "duplicates": 23
   },
-  "eligibleCount": 9364,
+  "eligibleCount": 11103,
   "wishlistMatchedCount": 0,
   "categories": {
     "persoonlijk": {
@@ -404,7 +404,7 @@
     },
     "supermarkt": {
       "label": "Supermarkt & boodschappen",
-      "available": 7925,
+      "available": 9469,
       "top10": [
         {
           "id": "prijsprofeet:vomar:vomar_folder_daily-cook-ceramic-pannenkoekpan_2026-12-13",
@@ -700,7 +700,7 @@
     },
     "drogisterij": {
       "label": "Drogisterij & verzorging",
-      "available": 1014,
+      "available": 1157,
       "top10": [
         {
           "id": "feedmycart:trekpleister:0c9f87003e0b9198",
@@ -1025,36 +1025,8 @@
     },
     "huis": {
       "label": "Wonen & huishouden",
-      "available": 416,
+      "available": 468,
       "top10": [
-        {
-          "id": "feedmycart:etos:7fae37d89d9fcd28",
-          "title": "Dreft Platinum Vaatwastabletten Miracle 31 Stuks",
-          "shop": "Etos",
-          "category": "huis",
-          "source": "FeedMyCart",
-          "url": "https://feedmycart.nl/en/countries/netherlands/etos/",
-          "priceEUR": 9.0,
-          "unitPriceEUR": null,
-          "unit": null,
-          "advertisedReferenceEUR": 29.99,
-          "advertisedDiscountPercent": 70.0,
-          "offerType": "1 voor €9",
-          "startDate": null,
-          "endDate": "2026-12-20",
-          "dateEstimated": false,
-          "individualDateUnknown": false,
-          "observedAt": "2026-12-16",
-          "wishMatches": [],
-          "evidence": "Retailer promotion reference, not an independently verified discount",
-          "verifiedDeal": false,
-          "verifiedAllInPrice": false,
-          "shippingEUR": null,
-          "quality": "Bronoverzicht of externe productfeed; exacte productpagina/voorraad niet bevestigd",
-          "directProductPage": false,
-          "bundle": false,
-          "rankScore": 39.5
-        },
         {
           "id": "feedmycart:trekpleister:8e60211db1d28746",
           "title": "vaatwastabletten power jaarvolume 272 stuks 272 stuks",
@@ -1252,18 +1224,46 @@
           "rankScore": 36.0
         },
         {
-          "id": "feedmycart:wibra:df4637a3c9350784",
-          "title": "Washand 2 stuks 16 x 21 cm – rib antraciet",
-          "shop": "Wibra",
+          "id": "prijsprofeet:plus:plus_591927_2026-12-16",
+          "title": "NALYS Toiletpapier Soft Giga Pack",
+          "shop": "PLUS",
+          "category": "huis",
+          "source": "PrijsProfeet",
+          "url": "https://www.plus.nl/product/nalys-toiletpapier-soft-giga-pack-zak-32-st-591927",
+          "priceEUR": 9.58,
+          "unitPriceEUR": 0.3,
+          "unit": "stuk",
+          "advertisedReferenceEUR": 23.96,
+          "advertisedDiscountPercent": 60.0,
+          "offerType": "percentage",
+          "startDate": "2026-12-16",
+          "endDate": "2026-12-22",
+          "dateEstimated": false,
+          "individualDateUnknown": false,
+          "observedAt": null,
+          "wishMatches": [],
+          "evidence": "Retailer promotion reference, not an independently verified discount",
+          "verifiedDeal": false,
+          "verifiedAllInPrice": false,
+          "shippingEUR": null,
+          "quality": "Bronoverzicht of externe productfeed; exacte productpagina/voorraad niet bevestigd",
+          "directProductPage": false,
+          "bundle": false,
+          "rankScore": 36.0
+        },
+        {
+          "id": "feedmycart:etos:7047b4648013051d",
+          "title": "Ariel 4-In-1 Pods Original Wasmiddelcapsules 30 Stuks",
+          "shop": "Etos",
           "category": "huis",
           "source": "FeedMyCart",
-          "url": "https://feedmycart.nl/en/countries/netherlands/wibra/",
-          "priceEUR": 0.5,
+          "url": "https://feedmycart.nl/en/countries/netherlands/etos/",
+          "priceEUR": 10.0,
           "unitPriceEUR": null,
           "unit": null,
-          "advertisedReferenceEUR": 1.29,
-          "advertisedDiscountPercent": 61.2,
-          "offerType": null,
+          "advertisedReferenceEUR": 24.99,
+          "advertisedDiscountPercent": 60.0,
+          "offerType": "60% korting",
           "startDate": null,
           "endDate": "2026-12-20",
           "dateEstimated": false,
@@ -1277,11 +1277,11 @@
           "quality": "Bronoverzicht of externe productfeed; exacte productpagina/voorraad niet bevestigd",
           "directProductPage": false,
           "bundle": false,
-          "rankScore": 33.42
+          "rankScore": 36.0
         },
         {
-          "id": "feedmycart:wibra:fce2f342d0238154",
-          "title": "Washandjes rib 2 stuks 16 x 21 cm – wit",
+          "id": "feedmycart:wibra:df4637a3c9350784",
+          "title": "Washand 2 stuks 16 x 21 cm – rib antraciet",
           "shop": "Wibra",
           "category": "huis",
           "source": "FeedMyCart",

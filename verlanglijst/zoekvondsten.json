@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T02:28:03.984200+01:00",
+  "updatedAt": "2026-12-16T17:14:51.284322+01:00",
   "scope": "Selective Bing RSS research, not an ecommerce API or live price verification",
   "searchedThisRun": 12,
   "errors": [],
@@ -45,71 +45,71 @@
     },
     {
       "wishId": "apple-airpods-pro",
-      "searchedAt": "2026-12-13T21:14:28.296051+01:00",
+      "searchedAt": "2026-12-16T17:14:51.284322+01:00",
       "query": "AirPods Pro",
       "leads": [],
-      "status": "stale",
+      "status": "ok",
       "searchSource": "Bing RSS webzoekresultaten"
     },
     {
       "wishId": "apple-macbook",
-      "searchedAt": "2026-12-13T21:14:28.296051+01:00",
+      "searchedAt": "2026-12-16T17:14:51.284322+01:00",
       "query": "Apple MacBook",
       "leads": [],
-      "status": "stale",
+      "status": "ok",
       "searchSource": "Bing RSS webzoekresultaten"
     },
     {
       "wishId": "apple-watch-ultra",
-      "searchedAt": "2026-12-13T21:14:28.296051+01:00",
+      "searchedAt": "2026-12-16T17:14:51.284322+01:00",
       "query": "Watch Ultra",
       "leads": [],
-      "status": "stale",
+      "status": "ok",
       "searchSource": "Bing RSS webzoekresultaten"
     },
     {
       "wishId": "rituals-homme",
-      "searchedAt": "2026-12-13T21:14:28.296051+01:00",
+      "searchedAt": "2026-12-16T17:14:51.284322+01:00",
       "query": "Rituals Homme",
       "leads": [],
-      "status": "stale",
+      "status": "ok",
       "searchSource": "Bing RSS webzoekresultaten"
     },
     {
       "wishId": "rituals-sport",
-      "searchedAt": "2026-12-13T21:14:28.296051+01:00",
+      "searchedAt": "2026-12-16T17:14:51.284322+01:00",
       "query": "Rituals Sport",
       "leads": [],
-      "status": "stale",
+      "status": "ok",
       "searchSource": "Bing RSS webzoekresultaten"
     },
     {
       "wishId": "giraffe-original",
-      "searchedAt": "2026-12-13T21:14:28.296051+01:00",
+      "searchedAt": "2026-12-16T17:14:51.284322+01:00",
       "query": "Giraffe Original Blend",
       "leads": [],
-      "status": "stale",
+      "status": "ok",
       "searchSource": "Bing RSS webzoekresultaten"
     },
     {
       "wishId": "ysl-m7",
-      "searchedAt": "2026-12-08T18:01:47.508064+01:00",
+      "searchedAt": "2026-12-16T17:14:51.284322+01:00",
       "query": "Yves Saint Laurent M7",
       "leads": [],
-      "status": "stale",
+      "status": "ok",
       "searchSource": "Bing RSS webzoekresultaten"
     },
     {
       "wishId": "ysl-y",
-      "searchedAt": "2026-12-08T18:01:47.508064+01:00",
+      "searchedAt": "2026-12-16T17:14:51.284322+01:00",
       "query": "Yves Saint Laurent Y",
       "leads": [],
-      "status": "stale",
+      "status": "ok",
       "searchSource": "Bing RSS webzoekresultaten"
     },
     {
       "wishId": "apple-imac",
-      "searchedAt": "2026-12-15T00:11:46.588531+01:00",
+      "searchedAt": "2026-12-16T17:14:51.284322+01:00",
       "query": "Apple iMac",
       "leads": [],
       "status": "ok",
@@ -117,15 +117,28 @@
     },
     {
       "wishId": "lampe-berger-geuren",
-      "searchedAt": "2026-12-15T00:11:46.588531+01:00",
+      "searchedAt": "2026-12-16T17:14:51.284322+01:00",
       "query": "Lampe Berger",
-      "leads": [],
+      "leads": [
+        {
+          "title": "OFFICIAL LAMPE BERGER STORE - MAISON BERGER",
+          "url": "https://maison-berger.com/",
+          "domain": "maison-berger.com",
+          "status": "Externe zoekvondst — prijs, maat, voorraad en actualiteit niet gecontroleerd"
+        },
+        {
+          "title": "Products – OFFICIAL LAMPE BERGER STORE USA - MAISON BERGER USA",
+          "url": "https://maison-berger.com/collections/all",
+          "domain": "maison-berger.com",
+          "status": "Externe zoekvondst — prijs, maat, voorraad en actualiteit niet gecontroleerd"
+        }
+      ],
       "status": "ok",
       "searchSource": "Bing RSS webzoekresultaten"
     },
     {
       "wishId": "usb-hubs-premium",
-      "searchedAt": "2026-12-16T02:28:03.984200+01:00",
+      "searchedAt": "2026-12-16T17:14:51.284322+01:00",
       "query": "Thunderbolt 4 dock",
       "leads": [],
       "status": "ok",
@@ -133,7 +146,7 @@
     },
     {
       "wishId": "hightech-gadgets",
-      "searchedAt": "2026-12-16T02:28:03.984200+01:00",
+      "searchedAt": "2026-12-16T17:14:51.284322+01:00",
       "query": "Matter smart home hub",
       "leads": [],
       "status": "ok",

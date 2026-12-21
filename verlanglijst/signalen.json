@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T15:51:12.963877+01:00",
+  "updatedAt": "2026-12-21T23:28:22.709618+01:00",
   "sourceSnapshots": [
     "2026-12-21T14:32:34+01:00",
-    "2026-12-20T13:01:32+01:00"
+    "2026-12-21T15:59:04+01:00"
   ],
   "wishCount": 23,
   "candidateCount": 0,
@@ -13,7 +13,7 @@
   "researchErrorCount": 0,
   "pricewatchCount": 0,
   "pricewatchErrorCount": 0,
-  "shopsSeen": 20,
+  "shopsSeen": 24,
   "shops": {
     "Albert Heijn": 2485,
     "Jumbo": 1688,
@@ -34,6 +34,10 @@
     "coop": 69,
     "SPAR": 52,
     "dagwinkel": 40,
+    "Etos": 40,
+    "Trekpleister": 40,
+    "DA": 24,
+    "Wibra": 19,
     "Action": 13
   },
   "items": [

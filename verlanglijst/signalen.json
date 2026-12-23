@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T14:30:55.300230+01:00",
+  "updatedAt": "2026-12-23T20:52:10.854669+01:00",
   "sourceSnapshots": [
     "2026-12-23T13:41:37+01:00",
-    "2026-12-22T14:53:04+01:00"
+    "2026-12-23T14:37:31+01:00"
   ],
   "wishCount": 23,
   "candidateCount": 0,
@@ -13,7 +13,7 @@
   "researchErrorCount": 0,
   "pricewatchCount": 0,
   "pricewatchErrorCount": 0,
-  "shopsSeen": 22,
+  "shopsSeen": 24,
   "shops": {
     "Albert Heijn": 2500,
     "Jumbo": 1739,
@@ -36,7 +36,9 @@
     "dagwinkel": 40,
     "Etos": 40,
     "Trekpleister": 40,
-    "Wibra": 18
+    "DA": 24,
+    "Wibra": 18,
+    "Action": 11
   },
   "items": [
     {

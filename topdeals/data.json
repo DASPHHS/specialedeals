@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T14:31:10.561674+01:00",
+  "generatedAt": "2026-12-23T20:52:26.655344+01:00",
   "timeZone": "Europe/Amsterdam",
   "sortPolicy": "Wishlist affinity, individual item price, source quality, advertised reference discount and source diversity. This is a ranked shortlist, NOT verified savings.",
   "coverage": "Only PrijsProfeet and selected FeedMyCart/DA/Intratuin sources; not all supermarkets, building-supply stores or webshops.",
@@ -17,7 +17,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "apple-airpods-pro"
       ],
@@ -33,7 +33,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "apple-airpods"
       ],
@@ -49,7 +49,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "lampe-berger-geuren"
       ],
@@ -65,7 +65,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "luxe-huisparfum-alternatief"
       ],
@@ -81,7 +81,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "hightech-gadgets"
       ],
@@ -97,7 +97,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "apple-macbook"
       ],
@@ -113,7 +113,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "apple-macbook"
       ],
@@ -129,7 +129,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "apple-imac"
       ],
@@ -145,7 +145,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "usb-hubs-premium"
       ],
@@ -161,7 +161,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "hoka-schoenen"
       ],
@@ -177,7 +177,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "hoka-schoenen"
       ],
@@ -193,7 +193,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "hoka-schoenen"
       ],
@@ -209,7 +209,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "arcteryx-gamma-broek"
       ],
@@ -225,7 +225,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "arcteryx-werkbroek-alternatief"
       ],
@@ -241,7 +241,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "arcteryx-wit-logo-shirt"
       ],
@@ -299,7 +299,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "dyson-handstofzuiger"
       ],
@@ -315,7 +315,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "dyson-airwrap"
       ],
@@ -331,7 +331,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "apple-watch-ultra"
       ],
@@ -347,7 +347,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-23T14:31:10.561674+01:00",
+      "checkedAgainstFeedAt": "2026-12-23T20:52:26.655344+01:00",
       "trackedWishIds": [
         "janzen-earth"
       ],
@@ -377,24 +377,24 @@
     {
       "source": "PrijsProfeet",
       "sourceUpdatedAt": "2026-12-23T13:41:37+01:00",
-      "ageHours": 0.8,
+      "ageHours": 7.2,
       "usable": true,
       "offersInSnapshot": 10123
     },
     {
       "source": "FeedMyCart",
-      "sourceUpdatedAt": "2026-12-22T14:53:04+01:00",
-      "ageHours": 23.6,
+      "sourceUpdatedAt": "2026-12-23T14:37:31+01:00",
+      "ageHours": 6.2,
       "usable": true,
-      "offersInSnapshot": 135
+      "offersInSnapshot": 133
     }
   ],
   "discarded": {
-    "expired_or_bad_price": 343,
+    "expired_or_bad_price": 306,
     "stale_source": 0,
     "duplicates": 26
   },
-  "eligibleCount": 9889,
+  "eligibleCount": 9924,
   "wishlistMatchedCount": 0,
   "categories": {
     "persoonlijk": {
@@ -404,7 +404,7 @@
     },
     "supermarkt": {
       "label": "Supermarkt & boodschappen",
-      "available": 8348,
+      "available": 8349,
       "top10": [
         {
           "id": "prijsprofeet:vomar:vomar_folder_daily-cook-ceramic-pannenkoekpan_2026-12-20",
@@ -619,7 +619,7 @@
           "endDate": "2026-12-27",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-22",
+          "observedAt": "2026-12-23",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -700,7 +700,7 @@
     },
     "drogisterij": {
       "label": "Drogisterij & verzorging",
-      "available": 1211,
+      "available": 1239,
       "top10": [
         {
           "id": "feedmycart:trekpleister:f5dad719aa50e5c0",
@@ -719,7 +719,7 @@
           "endDate": "2026-12-27",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-22",
+          "observedAt": "2026-12-23",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -731,64 +731,8 @@
           "rankScore": 38
         },
         {
-          "id": "feedmycart:etos:59bf3023e5523a18",
-          "title": "The Inkey List Fulvic Acid (150ml)",
-          "shop": "Etos",
-          "category": "drogisterij",
-          "source": "FeedMyCart",
-          "url": "https://feedmycart.nl/en/countries/netherlands/etos/",
-          "priceEUR": 3.3,
-          "unitPriceEUR": null,
-          "unit": null,
-          "advertisedReferenceEUR": 10.99,
-          "advertisedDiscountPercent": 70.0,
-          "offerType": "25% korting",
-          "startDate": null,
-          "endDate": "2026-12-27",
-          "dateEstimated": false,
-          "individualDateUnknown": false,
-          "observedAt": "2026-12-22",
-          "wishMatches": [],
-          "evidence": "Retailer promotion reference, not an independently verified discount",
-          "verifiedDeal": false,
-          "verifiedAllInPrice": false,
-          "shippingEUR": null,
-          "quality": "Bronoverzicht of externe productfeed; exacte productpagina/voorraad niet bevestigd",
-          "directProductPage": false,
-          "bundle": false,
-          "rankScore": 37.5
-        },
-        {
-          "id": "feedmycart:etos:5ee656a75134626b",
-          "title": "The INKEY List Symbright Moisturizer 50 ML",
-          "shop": "Etos",
-          "category": "drogisterij",
-          "source": "FeedMyCart",
-          "url": "https://feedmycart.nl/en/countries/netherlands/etos/",
-          "priceEUR": 3.3,
-          "unitPriceEUR": null,
-          "unit": null,
-          "advertisedReferenceEUR": 10.99,
-          "advertisedDiscountPercent": 70.0,
-          "offerType": "25% korting",
-          "startDate": null,
-          "endDate": "2026-12-27",
-          "dateEstimated": false,
-          "individualDateUnknown": false,
-          "observedAt": "2026-12-22",
-          "wishMatches": [],
-          "evidence": "Retailer promotion reference, not an independently verified discount",
-          "verifiedDeal": false,
-          "verifiedAllInPrice": false,
-          "shippingEUR": null,
-          "quality": "Bronoverzicht of externe productfeed; exacte productpagina/voorraad niet bevestigd",
-          "directProductPage": false,
-          "bundle": false,
-          "rankScore": 37.5
-        },
-        {
-          "id": "feedmycart:etos:b10b63ed418f2c11",
-          "title": "Haus Labs by Lady Gaga Color Fuse Talc-Free Powder French Rosette",
+          "id": "feedmycart:etos:f8bff2b55160d1ff",
+          "title": "Haus Labs by Lady Gaga Bio-radiant Gel-powder Peach Quartz",
           "shop": "Etos",
           "category": "drogisterij",
           "source": "FeedMyCart",
@@ -803,7 +747,35 @@
           "endDate": "2026-12-27",
           "dateEstimated": false,
           "individualDateUnknown": false,
-          "observedAt": "2026-12-22",
+          "observedAt": "2026-12-23",
+          "wishMatches": [],
+          "evidence": "Retailer promotion reference, not an independently verified discount",
+          "verifiedDeal": false,
+          "verifiedAllInPrice": false,
+          "shippingEUR": null,
+          "quality": "Bronoverzicht of externe productfeed; exacte productpagina/voorraad niet bevestigd",
+          "directProductPage": false,
+          "bundle": false,
+          "rankScore": 37.5
+        },
+        {
+          "id": "feedmycart:etos:adf0785e14657906",
+          "title": "Haus Labs by Lady Gaga Bio-radiant Gel-powder Pink Amethyst",
+          "shop": "Etos",
+          "category": "drogisterij",
+          "source": "FeedMyCart",
+          "url": "https://feedmycart.nl/en/countries/netherlands/etos/",
+          "priceEUR": 11.1,
+          "unitPriceEUR": null,
+          "unit": null,
+          "advertisedReferenceEUR": 36.99,
+          "advertisedDiscountPercent": 70.0,
+          "offerType": null,
+          "startDate": null,
+          "endDate": "2026-12-27",
+          "dateEstimated": false,
+          "individualDateUnknown": false,
+          "observedAt": "2026-12-23",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -831,7 +803,7 @@
           "endDate": "2026-12-27",
           "dateEstimated": false,
           "individualDateUnknown": false,
-          "observedAt": "2026-12-22",
+          "observedAt": "2026-12-23",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -859,7 +831,7 @@
           "endDate": "2026-12-27",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-22",
+          "observedAt": "2026-12-23",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -869,6 +841,34 @@
           "directProductPage": false,
           "bundle": false,
           "rankScore": 37.08
+        },
+        {
+          "id": "feedmycart:etos:699ce4dfc0b6131d",
+          "title": "DKNY Be Delicious Eau De Parfum 100 ML",
+          "shop": "Etos",
+          "category": "drogisterij",
+          "source": "FeedMyCart",
+          "url": "https://feedmycart.nl/en/countries/netherlands/etos/",
+          "priceEUR": 37.49,
+          "unitPriceEUR": null,
+          "unit": null,
+          "advertisedReferenceEUR": 100.0,
+          "advertisedDiscountPercent": 62.5,
+          "offerType": "25% korting",
+          "startDate": null,
+          "endDate": "2026-12-27",
+          "dateEstimated": false,
+          "individualDateUnknown": false,
+          "observedAt": "2026-12-23",
+          "wishMatches": [],
+          "evidence": "Retailer promotion reference, not an independently verified discount",
+          "verifiedDeal": false,
+          "verifiedAllInPrice": false,
+          "shippingEUR": null,
+          "quality": "Bronoverzicht of externe productfeed; exacte productpagina/voorraad niet bevestigd",
+          "directProductPage": false,
+          "bundle": false,
+          "rankScore": 34.88
         },
         {
           "id": "prijsprofeet:dirk:dirk_126783_2026-12-20",
@@ -943,7 +943,7 @@
           "endDate": "2026-12-27",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-22",
+          "observedAt": "2026-12-23",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -971,7 +971,7 @@
           "endDate": "2026-12-27",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-22",
+          "observedAt": "2026-12-23",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -996,7 +996,7 @@
     },
     "huis": {
       "label": "Wonen & huishouden",
-      "available": 326,
+      "available": 331,
       "top10": [
         {
           "id": "feedmycart:trekpleister:26a689105f473051",
@@ -1015,7 +1015,7 @@
           "endDate": "2026-12-27",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-22",
+          "observedAt": "2026-12-23",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -1043,7 +1043,7 @@
           "endDate": "2026-12-27",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-22",
+          "observedAt": "2026-12-23",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -1071,7 +1071,7 @@
           "endDate": "2026-12-27",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-22",
+          "observedAt": "2026-12-23",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -1239,7 +1239,7 @@
           "endDate": "2026-12-27",
           "dateEstimated": false,
           "individualDateUnknown": false,
-          "observedAt": "2026-12-22",
+          "observedAt": "2026-12-23",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -1267,7 +1267,7 @@
           "endDate": "2026-12-27",
           "dateEstimated": false,
           "individualDateUnknown": false,
-          "observedAt": "2026-12-22",
+          "observedAt": "2026-12-23",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -1282,7 +1282,7 @@
     },
     "overig": {
       "label": "Overige buitenkansjes",
-      "available": 4,
+      "available": 5,
       "top10": [
         {
           "id": "feedmycart:trekpleister:6bd3f77475f884f7",
@@ -1301,7 +1301,7 @@
           "endDate": "2026-12-27",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-22",
+          "observedAt": "2026-12-23",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -1329,7 +1329,7 @@
           "endDate": "2026-12-27",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-22",
+          "observedAt": "2026-12-23",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -1357,7 +1357,7 @@
           "endDate": "2026-12-27",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-22",
+          "observedAt": "2026-12-23",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -1385,7 +1385,7 @@
           "endDate": "2026-12-27",
           "dateEstimated": false,
           "individualDateUnknown": true,
-          "observedAt": "2026-12-22",
+          "observedAt": "2026-12-23",
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -1395,6 +1395,34 @@
           "directProductPage": false,
           "bundle": false,
           "rankScore": 24.46
+        },
+        {
+          "id": "feedmycart:action:13b29fdc11309b65",
+          "title": "Royal Leerdam champagneglazen 3 stuks | 210 ml",
+          "shop": "Action",
+          "category": "overig",
+          "source": "FeedMyCart",
+          "url": "https://feedmycart.nl/en/countries/netherlands/action/",
+          "priceEUR": 2.99,
+          "unitPriceEUR": null,
+          "unit": null,
+          "advertisedReferenceEUR": null,
+          "advertisedDiscountPercent": null,
+          "offerType": null,
+          "startDate": null,
+          "endDate": "2026-12-29",
+          "dateEstimated": false,
+          "individualDateUnknown": true,
+          "observedAt": "2026-12-23",
+          "wishMatches": [],
+          "evidence": "Retailer promotion reference, not an independently verified discount",
+          "verifiedDeal": false,
+          "verifiedAllInPrice": false,
+          "shippingEUR": null,
+          "quality": "Bronoverzicht of externe productfeed; exacte productpagina/voorraad niet bevestigd",
+          "directProductPage": false,
+          "bundle": false,
+          "rankScore": 7
         }
       ]
     }

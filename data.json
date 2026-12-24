@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:16:45.653642+00:00",
+  "updatedAt": "2026-12-24T06:12:06.322406+00:00",
   "items": [
     {
       "id": "official-anwb-parijs-kampioen4-2026",
@@ -20,32 +20,34 @@
       "source": "ANWB",
       "audience": "all",
       "score": 95,
-      "discoveredAt": "2026-12-24T00:16:45.653642+00:00",
-      "lastSeenAt": "2026-12-24T00:16:45.653642+00:00",
+      "discoveredAt": "2026-12-24T06:12:06.322406+00:00",
+      "lastSeenAt": "2026-12-24T06:12:06.322406+00:00",
       "status": "Voorwaarden handmatig gecontroleerd op 2026-11-01; controleer opnieuw bij deelname"
     }
   ],
   "sources": [
     {
       "name": "We Love Sample Sales",
-      "status": "ok",
-      "count": 0
+      "status": "error",
+      "count": 0,
+      "error": "Remote end closed connection without response"
     },
     {
       "name": "Stockverkopen",
-      "status": "ok",
-      "count": 0
+      "status": "error",
+      "count": 0,
+      "error": "Remote end closed connection without response"
     },
     {
       "name": "Your Sample Sale",
-      "status": "ok",
-      "count": 0
+      "status": "error",
+      "count": 0,
+      "error": "Remote end closed connection without response"
     },
     {
       "name": "Eventbrite",
-      "status": "error",
-      "count": 0,
-      "error": "HTTP Error 405: Not Allowed"
+      "status": "ok",
+      "count": 0
     },
     {
       "name": "Chicmi",
@@ -54,8 +56,9 @@
     },
     {
       "name": "GratiZ",
-      "status": "ok",
-      "count": 0
+      "status": "error",
+      "count": 0,
+      "error": "HTTP 202"
     },
     {
       "name": "Prijsvragen.nl",
@@ -64,8 +67,9 @@
     },
     {
       "name": "Gratiswinactie",
-      "status": "ok",
-      "count": 0
+      "status": "error",
+      "count": 0,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AlleFolders",
@@ -134,8 +138,9 @@
     },
     {
       "name": "Arc'teryx Trekkinn",
-      "status": "ok",
-      "count": 0
+      "status": "error",
+      "count": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "Arc'teryx Ekosport",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:48:16.667318+00:00",
+  "updatedAt": "2026-12-25T23:57:12.352241+00:00",
   "items": [
     {
       "id": "official-anwb-parijs-kampioen4-2026",
@@ -20,8 +20,8 @@
       "source": "ANWB",
       "audience": "all",
       "score": 95,
-      "discoveredAt": "2026-12-25T19:48:16.667318+00:00",
-      "lastSeenAt": "2026-12-25T19:48:16.667318+00:00",
+      "discoveredAt": "2026-12-25T23:57:12.352241+00:00",
+      "lastSeenAt": "2026-12-25T23:57:12.352241+00:00",
       "status": "Voorwaarden handmatig gecontroleerd op 2026-11-01; controleer opnieuw bij deelname"
     }
   ],
@@ -56,8 +56,9 @@
     },
     {
       "name": "GratiZ",
-      "status": "ok",
-      "count": 0
+      "status": "error",
+      "count": 0,
+      "error": "HTTP 202"
     },
     {
       "name": "Prijsvragen.nl",
@@ -137,9 +138,8 @@
     },
     {
       "name": "Arc'teryx Trekkinn",
-      "status": "error",
-      "count": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "status": "ok",
+      "count": 0
     },
     {
       "name": "Arc'teryx Ekosport",

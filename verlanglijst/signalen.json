@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T12:52:37.416113+01:00",
+  "updatedAt": "2026-12-26T17:11:48.361627+01:00",
   "sourceSnapshots": [
-    "2026-12-25T23:11:30+01:00",
-    "2026-12-25T14:36:17+01:00"
+    "2026-12-26T12:56:26+01:00",
+    "2026-12-26T13:52:58+01:00"
   ],
   "wishCount": 23,
   "candidateCount": 0,
@@ -13,12 +13,12 @@
   "researchErrorCount": 0,
   "pricewatchCount": 0,
   "pricewatchErrorCount": 0,
-  "shopsSeen": 23,
+  "shopsSeen": 24,
   "shops": {
     "Albert Heijn": 2500,
     "Jumbo": 1693,
     "PLUS": 1636,
-    "Poiesz": 858,
+    "Poiesz": 859,
     "Hoogvliet": 783,
     "DekaMarkt": 630,
     "Ekoplaza": 564,
@@ -36,7 +36,8 @@
     "dagwinkel": 40,
     "Etos": 40,
     "Trekpleister": 40,
-    "Wibra": 19,
+    "DA": 24,
+    "Wibra": 17,
     "Action": 11
   },
   "items": [

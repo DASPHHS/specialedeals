@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T23:41:54.377305+01:00",
+  "updatedAt": "2026-12-26T03:51:46.062895+01:00",
   "sourceSnapshots": [
     "2026-12-25T23:11:30+01:00",
     "2026-12-25T14:36:17+01:00"
@@ -13,7 +13,7 @@
   "researchErrorCount": 0,
   "pricewatchCount": 0,
   "pricewatchErrorCount": 0,
-  "shopsSeen": 24,
+  "shopsSeen": 23,
   "shops": {
     "Albert Heijn": 2500,
     "Jumbo": 1693,
@@ -28,7 +28,7 @@
     "Coop": 169,
     "MCD": 166,
     "Boon's Markt": 165,
-    "Aldi": 160,
+    "Aldi": 153,
     "Nettorama": 150,
     "Lidl": 140,
     "coop": 69,
@@ -36,7 +36,6 @@
     "dagwinkel": 40,
     "Etos": 40,
     "Trekpleister": 40,
-    "DA": 24,
     "Wibra": 19,
     "Action": 11
   },

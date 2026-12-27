@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T12:58:46.468740+01:00",
+  "updatedAt": "2026-12-27T15:22:04.041375+01:00",
   "sourceSnapshots": [
-    "2026-12-26T22:04:45+01:00",
-    "2026-12-26T13:52:58+01:00"
+    "2026-12-27T13:07:14+01:00",
+    "2026-12-27T14:03:17+01:00"
   ],
   "wishCount": 23,
   "candidateCount": 0,
@@ -13,13 +13,14 @@
   "researchErrorCount": 0,
   "pricewatchCount": 0,
   "pricewatchErrorCount": 0,
-  "shopsSeen": 21,
+  "shopsSeen": 24,
   "shops": {
     "Albert Heijn": 2500,
-    "Jumbo": 1848,
+    "Jumbo": 1849,
     "PLUS": 1285,
-    "Hoogvliet": 783,
+    "Hoogvliet": 784,
     "DekaMarkt": 630,
+    "Poiesz": 597,
     "Ekoplaza": 564,
     "Dirk": 440,
     "Amazing Oriental": 335,
@@ -28,13 +29,15 @@
     "Boon's Markt": 165,
     "Aldi": 153,
     "Nettorama": 150,
-    "Lidl": 143,
+    "Vomar": 149,
+    "Lidl": 146,
     "coop": 68,
     "SPAR": 52,
     "dagwinkel": 40,
     "Etos": 40,
     "Trekpleister": 40,
-    "Wibra": 17,
+    "DA": 24,
+    "Wibra": 14,
     "Action": 11
   },
   "items": [

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T23:39:11.479067+01:00",
+  "generatedAt": "2026-12-30T04:24:34.459179+01:00",
   "timeZone": "Europe/Amsterdam",
   "sortPolicy": "Wishlist affinity, individual item price, source quality, advertised reference discount and source diversity. This is a ranked shortlist, NOT verified savings.",
   "coverage": "Only PrijsProfeet and selected FeedMyCart/DA/Intratuin sources; not all supermarkets, building-supply stores or webshops.",
@@ -17,7 +17,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "apple-airpods-pro"
       ],
@@ -33,7 +33,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "apple-airpods"
       ],
@@ -49,7 +49,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "lampe-berger-geuren"
       ],
@@ -65,7 +65,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "luxe-huisparfum-alternatief"
       ],
@@ -81,7 +81,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "hightech-gadgets"
       ],
@@ -97,7 +97,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "apple-macbook"
       ],
@@ -113,7 +113,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "apple-macbook"
       ],
@@ -129,7 +129,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "apple-imac"
       ],
@@ -145,7 +145,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "usb-hubs-premium"
       ],
@@ -161,7 +161,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "hoka-schoenen"
       ],
@@ -177,7 +177,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "hoka-schoenen"
       ],
@@ -193,7 +193,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "hoka-schoenen"
       ],
@@ -209,7 +209,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "arcteryx-gamma-broek"
       ],
@@ -225,7 +225,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "arcteryx-werkbroek-alternatief"
       ],
@@ -241,7 +241,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "arcteryx-wit-logo-shirt"
       ],
@@ -299,7 +299,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "dyson-handstofzuiger"
       ],
@@ -315,7 +315,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "dyson-airwrap"
       ],
@@ -331,7 +331,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "apple-watch-ultra"
       ],
@@ -347,7 +347,7 @@
       "state": "no_offer_in_feeds",
       "method": "Existing retailer/supermarket feed title-matching, not an exact SKU check",
       "note": "Geen passende actuele winkelprijs in aangesloten feeds; geen bewijs dat er elders geen aanbieding is.",
-      "checkedAgainstFeedAt": "2026-12-29T23:39:11.479067+01:00",
+      "checkedAgainstFeedAt": "2026-12-30T04:24:34.459179+01:00",
       "trackedWishIds": [
         "janzen-earth"
       ],
@@ -376,25 +376,25 @@
   "sourceHealth": [
     {
       "source": "PrijsProfeet",
-      "sourceUpdatedAt": "2026-12-29T14:58:29+01:00",
-      "ageHours": 8.7,
+      "sourceUpdatedAt": "2026-12-29T23:50:54+01:00",
+      "ageHours": 4.6,
       "usable": true,
       "offersInSnapshot": 10330
     },
     {
       "source": "FeedMyCart",
       "sourceUpdatedAt": "2026-12-29T15:54:57+01:00",
-      "ageHours": 7.7,
+      "ageHours": 12.5,
       "usable": true,
       "offersInSnapshot": 165
     }
   ],
   "discarded": {
-    "expired_or_bad_price": 718,
+    "expired_or_bad_price": 995,
     "stale_source": 0,
-    "duplicates": 30
+    "duplicates": 35
   },
-  "eligibleCount": 9747,
+  "eligibleCount": 9465,
   "wishlistMatchedCount": 0,
   "categories": {
     "persoonlijk": {
@@ -404,7 +404,7 @@
     },
     "supermarkt": {
       "label": "Supermarkt & boodschappen",
-      "available": 8145,
+      "available": 7939,
       "top10": [
         {
           "id": "prijsprofeet:vomar:vomar_folder_daily-cook-ceramic-pannenkoekpan_2026-12-27",
@@ -700,7 +700,7 @@
     },
     "drogisterij": {
       "label": "Drogisterij & verzorging",
-      "available": 1251,
+      "available": 1182,
       "top10": [
         {
           "id": "feedmycart:trekpleister:2e37db1e22f78e87",
@@ -899,6 +899,34 @@
           "rankScore": 37.08
         },
         {
+          "id": "prijsprofeet:hoogvliet:hoogvliet_folder_dove-men-clean-comfort-cucumber-of-invisible_2026-12-30",
+          "title": "Dove Men Clean Comfort, Cucumber of Invisible",
+          "shop": "Hoogvliet",
+          "category": "drogisterij",
+          "source": "PrijsProfeet",
+          "url": "https://hoogvliet.nl/folders",
+          "priceEUR": 2.49,
+          "unitPriceEUR": 12.45,
+          "unit": "L",
+          "advertisedReferenceEUR": 7.99,
+          "advertisedDiscountPercent": 68.8,
+          "offerType": "percentage",
+          "startDate": "2026-12-30",
+          "endDate": "2027-01-05",
+          "dateEstimated": false,
+          "individualDateUnknown": false,
+          "observedAt": null,
+          "wishMatches": [],
+          "evidence": "Retailer promotion reference, not an independently verified discount",
+          "verifiedDeal": false,
+          "verifiedAllInPrice": false,
+          "shippingEUR": null,
+          "quality": "Bronoverzicht of externe productfeed; exacte productpagina/voorraad niet bevestigd",
+          "directProductPage": false,
+          "bundle": false,
+          "rankScore": 37.08
+        },
+        {
           "id": "feedmycart:etos:c2b7bca58c154bef",
           "title": "DKNY Be Delicious Eau De Parfum 30 ML",
           "shop": "Etos",
@@ -953,25 +981,31 @@
           "directProductPage": false,
           "bundle": false,
           "rankScore": 34.42
-        },
+        }
+      ]
+    },
+    "elektronica": {
+      "label": "Elektronica & gadgets",
+      "available": 1,
+      "top10": [
         {
-          "id": "feedmycart:etos:a7030bc32082a03a",
-          "title": "L'Oréal Paris Infaillible Setting Spray 75 ML",
-          "shop": "Etos",
-          "category": "drogisterij",
-          "source": "FeedMyCart",
-          "url": "https://feedmycart.nl/en/countries/netherlands/etos/",
-          "priceEUR": 5.2,
+          "id": "prijsprofeet:hoogvliet:hoogvliet_folder_draadloze-stoelverwamingsdeken-inclusief-powerbank-of-sinji_2026-12-30",
+          "title": "Draadloze stoelverwamingsdeken inclusief powerbank of Sinji infrarood beenverwarmer",
+          "shop": "Hoogvliet",
+          "category": "elektronica",
+          "source": "PrijsProfeet",
+          "url": "https://hoogvliet.nl/folders",
+          "priceEUR": 24.99,
           "unitPriceEUR": null,
           "unit": null,
-          "advertisedReferenceEUR": 12.99,
-          "advertisedDiscountPercent": 60.0,
-          "offerType": "60% korting",
-          "startDate": null,
-          "endDate": "2027-01-03",
+          "advertisedReferenceEUR": 44.99,
+          "advertisedDiscountPercent": 44.5,
+          "offerType": "percentage",
+          "startDate": "2026-12-30",
+          "endDate": "2027-01-05",
           "dateEstimated": false,
           "individualDateUnknown": false,
-          "observedAt": "2026-12-29",
+          "observedAt": null,
           "wishMatches": [],
           "evidence": "Retailer promotion reference, not an independently verified discount",
           "verifiedDeal": false,
@@ -980,14 +1014,9 @@
           "quality": "Bronoverzicht of externe productfeed; exacte productpagina/voorraad niet bevestigd",
           "directProductPage": false,
           "bundle": false,
-          "rankScore": 34.0
+          "rankScore": 34.58
         }
       ]
-    },
-    "elektronica": {
-      "label": "Elektronica & gadgets",
-      "available": 0,
-      "top10": []
     },
     "sport": {
       "label": "Sport & outdoor",
@@ -996,7 +1025,7 @@
     },
     "huis": {
       "label": "Wonen & huishouden",
-      "available": 348,
+      "available": 341,
       "top10": [
         {
           "id": "feedmycart:trekpleister:fff00248d9d98f5f",
@@ -1282,7 +1311,7 @@
     },
     "overig": {
       "label": "Overige buitenkansjes",
-      "available": 3,
+      "available": 2,
       "top10": [
         {
           "id": "feedmycart:kruidvat:ef36573525ba5491",
@@ -1327,34 +1356,6 @@
           "offerType": null,
           "startDate": null,
           "endDate": "2027-01-03",
-          "dateEstimated": false,
-          "individualDateUnknown": true,
-          "observedAt": "2026-12-29",
-          "wishMatches": [],
-          "evidence": "Retailer promotion reference, not an independently verified discount",
-          "verifiedDeal": false,
-          "verifiedAllInPrice": false,
-          "shippingEUR": null,
-          "quality": "Bronoverzicht of externe productfeed; exacte productpagina/voorraad niet bevestigd",
-          "directProductPage": false,
-          "bundle": false,
-          "rankScore": 7
-        },
-        {
-          "id": "feedmycart:action:13b29fdc11309b65",
-          "title": "Royal Leerdam champagneglazen 3 stuks | 210 ml",
-          "shop": "Action",
-          "category": "overig",
-          "source": "FeedMyCart",
-          "url": "https://feedmycart.nl/en/countries/netherlands/action/",
-          "priceEUR": 2.99,
-          "unitPriceEUR": null,
-          "unit": null,
-          "advertisedReferenceEUR": null,
-          "advertisedDiscountPercent": null,
-          "offerType": null,
-          "startDate": null,
-          "endDate": "2026-12-29",
           "dateEstimated": false,
           "individualDateUnknown": true,
           "observedAt": "2026-12-29",

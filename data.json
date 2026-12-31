@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:37:06.030856+00:00",
+  "updatedAt": "2026-12-31T10:45:03.505171+00:00",
   "items": [
     {
       "id": "official-anwb-parijs-kampioen4-2026",
@@ -20,8 +20,8 @@
       "source": "ANWB",
       "audience": "all",
       "score": 95,
-      "discoveredAt": "2026-12-31T02:37:06.030856+00:00",
-      "lastSeenAt": "2026-12-31T02:37:06.030856+00:00",
+      "discoveredAt": "2026-12-31T10:45:03.505171+00:00",
+      "lastSeenAt": "2026-12-31T10:45:03.505171+00:00",
       "status": "Voorwaarden handmatig gecontroleerd op 2026-11-01; controleer opnieuw bij deelname"
     }
   ],
@@ -74,8 +74,9 @@
     },
     {
       "name": "Reclamefolder",
-      "status": "ok",
-      "count": 0
+      "status": "error",
+      "count": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "Pepper",

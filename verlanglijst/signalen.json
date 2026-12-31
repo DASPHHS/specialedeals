@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T20:20:58.182472+01:00",
+  "updatedAt": "2026-12-31T01:57:49.745618+01:00",
   "sourceSnapshots": [
-    "2026-12-30T14:10:31+01:00",
+    "2026-12-30T23:57:34+01:00",
     "2026-12-30T15:09:15+01:00"
   ],
   "wishCount": 23,
@@ -13,7 +13,7 @@
   "researchErrorCount": 0,
   "pricewatchCount": 0,
   "pricewatchErrorCount": 0,
-  "shopsSeen": 25,
+  "shopsSeen": 24,
   "shops": {
     "Albert Heijn": 2485,
     "Jumbo": 1829,
@@ -24,8 +24,8 @@
     "Dirk": 442,
     "Ekoplaza": 342,
     "Amazing Oriental": 326,
+    "Vomar": 158,
     "Aldi": 158,
-    "Vomar": 149,
     "Nettorama": 105,
     "Lidl": 105,
     "Coop": 89,
@@ -37,7 +37,6 @@
     "Kruidvat": 38,
     "dagwinkel": 34,
     "SPAR": 32,
-    "DA": 24,
     "Wibra": 14,
     "Action": 7
   },
